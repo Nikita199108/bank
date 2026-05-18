@@ -1,0 +1,24 @@
+/* Global */
+/* ------------------------------------ */
+@use "global/_normalize.scss";
+@use "variables";
+@use "global/_mixins";
+@use "global/_fonts";
+@use "global/_reboot";
+@use "global/_container";
+@use "global/_visually-hidden";
+
+
+/* Blocks */
+/* ------------------------------------ */
+@use "blocks/_uikit";
+@use "blocks/_btn";
+@use "blocks/_custom-radio-payment";
+@use "blocks/_custom-checkbox";
+@use "blocks/_custom-input";
+@use "blocks/_link";
+@use "blocks/_social";
+@use "blocks/_subscribe-card";
+@use "blocks/_advantage-card";
+@use "blocks/_card-news";
+@use "blocks/_rating-card";
